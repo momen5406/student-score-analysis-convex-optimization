@@ -1,2 +1,1 @@
-# student-score-analysis-convex-optimization 
-22
+# Student score analysis and convex optimization
